@@ -1,0 +1,19 @@
+.div_carte {
+  width: 300px;
+  height: 300px;
+  margin: 1em;
+  padding: 1em;
+  background-image: url("https://www.sciencesetavenir.fr/assets/img/2020/11/26/cover-r4x3w1200-5fc010c960a32-39f76551c532c8f53abafd944edd2d7eb8cc9d62-jpg.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border: none;
+  text-align: center;
+  box-shadow: 20px 20px 20px rgba(40, 40, 40, 0.9);
+  color: white;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: bolder;
+  transition: all 1s ease-in;
+}
+.div_carte:hover {
+  box-shadow: 40px 40px 40px rgba(40, 40, 40, 0.9);
+}
