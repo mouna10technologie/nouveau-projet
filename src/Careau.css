@@ -4,15 +4,15 @@
   flex-wrap: nowrap;
   background-color: black;
   color: white;
-  font: 1em sans-serif;
+/*  font: 1em sans-serif;
   font-family: Arial, Helvetica, sans-serif;
   font-weight: bold;
-  font-style: unset;
+  font-style: unset;*/
   margin: 1rem;
   padding: auto;
   border-radius: 20px;
   transition: all 1s ease-out;
 }
-.div_careau:hover {
+.div_careau:hover{
   box-shadow: 0 20px 30px rgba(255, 255, 255, 0.1);
 }

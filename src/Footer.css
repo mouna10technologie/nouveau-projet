@@ -1,0 +1,65 @@
+footer {
+  background-color: #000000;       /* Fond noir élégant */
+  color: #ffffff;                  /* Texte blanc par défaut */
+  padding: 40px 20px;
+  display: flex;
+  flex-wrap: wrap;                 /* Responsive */
+  justify-content: space-between;
+  gap: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  border-top: 1px solid #333333;   /* Ligne de séparation discrète */
+}
+
+/* Titres des sections */
+footer h4 {
+  color: #00bcd4;                 /* Bleu cyan pour les titres */
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+/* Paragraphes et textes */
+footer p {
+  margin: 6px 0;
+  color: #cccccc;                 /* Gris clair pour le texte secondaire */
+}
+
+/* Liens */
+footer a {
+  color: #cccccc;                 /* Gris clair de base */
+  text-decoration: none;
+  display: block;
+  margin-bottom: 5px;
+  transition: color 0.3s ease;
+  margin: 10px;
+}
+
+footer a:hover {
+  color: #ffffff;                 /* Hover en blanc pour contraste */
+}
+
+/* Section légale */
+.footer-legal {
+  width: 100%;
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #333333;
+  font-size: 12px;
+  color: #888888;
+  margin: 10px;
+}
+
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  footer div {
+    width: 100%;
+  }
+}

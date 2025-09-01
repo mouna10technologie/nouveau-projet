@@ -7,7 +7,7 @@ function Body() {
           <h1 className="le_h1">
             Construisez votre avenir, valorisez votre talent.
           </h1>
-          <h2>L’avenir appartient à ceux qui osent.</h2>
+          <h2 className="le_h2">L’avenir appartient à ceux qui osent.</h2>
           <p>
             Montrez ce que vous valez. Créez votre profil, exposez vos projets
             et faites-vous remarquer par les recruteurs qui comptent. Ici,
@@ -22,7 +22,7 @@ function Body() {
         </div>
 
         <div className="div2">
-          <img
+          <img className="image_body"
             src="/Personne_AI.jpg"
             alt="image principale"
             width="300px"
